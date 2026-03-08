@@ -1,0 +1,6 @@
+pytest
+openpyxl
+numpy
+pandas
+scikit-learn
+xlrd
